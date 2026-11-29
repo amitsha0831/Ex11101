@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Ex11101</string>
+    <string name="number_base_calculator">\@string/number_base_calculator\n</string>
+    <string name="enter_starting_integer">Enter starting integer</string>
+    <string name="enter_step_size">Enter step size</string>
+    <string name="select_display_base">Select display base:</string>
+    <string name="decimal_dec">Decimal (DEC)</string>
+    <string name="binary_bin">Binary (BIN)</string>
+    <string name="hexadecimal_hex">Hexadecimal (HEX)</string>
+    <string name="show_sequence">Show Sequence</string>
+    <string name="select_an_item_from_the_list_to_view_its_details">Select an item from the list to view its details</string>
+    <string name="back">Back</string>
+
+</resources>
