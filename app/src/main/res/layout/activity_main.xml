@@ -13,7 +13,7 @@
         android:text="Number Base Calculator"
         android:textSize="26sp"
         android:textStyle="bold"
-        android:layout_marginBottom="24dp" />
+        android:layout_marginBottom="26dp" />
 
     <EditText
         android:id="@+id/etStart"
